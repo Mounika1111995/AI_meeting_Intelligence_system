@@ -1,0 +1,358 @@
+{
+    "reference_date": "2026-12-06",
+    "meetings": [
+        {
+            "meeting": {
+                "meeting_name": "Product Sync",
+                "participants": [
+                    "Emily",
+                    "Isabella",
+                    "James",
+                    "Oliver",
+                    "William",
+                    "Michael",
+                    "Emma",
+                    "Daniel",
+                    "Henry",
+                    "Sophia"
+                ],
+                "main_topics": [
+                    "CSV export feature request",
+                    "Rollout and messaging",
+                    "Analytics and backend endpoints",
+                    "Security review",
+                    "Rate limiting"
+                ],
+                "summary": "The team discussed implementing a lightweight version of the CSV export feature based on strong customer and support requests. They decided to ship it behind a feature flag, defined technical and analytics requirements, and assigned action items for rollout documentation, event definition, security review, and messaging.",
+                "important_points": [
+                    "Customer feedback and support requests strongly drive the need for a CSV export.",
+                    "A lightweight version will be shipped first behind a feature flag.",
+                    "Backend endpoint is slated for the 15th, making frontend development trivial afterwards.",
+                    "Analytics events will track export usage.",
+                    "Security review is needed before enabling the feature flag for all users.",
+                    "Potential need for export rate limiting discussed and logged as a risk."
+                ],
+                "action_items": [
+                    {
+                        "task": "Create a rollout one-pager for support and sales",
+                        "owner_mentioned": "Emily",
+                        "original_deadline": "next Friday",
+                        "timestamp": "04:10",
+                        "evidence": "[04:10] James: Can someone own that by next Friday? [04:30] Emily: I can, but need confirmation from support.",
+                        "assignment_status": "tentative",
+                        "priority": "Medium",
+                        "priority_reason": "Important for aligning support and sales on the new feature rollout.",
+                        "urgency": "Medium",
+                        "urgency_reason": "Due by next Friday, coinciding with ongoing development.",
+                        "review_required": true,
+                        "review_reason": "Emily noted she needs confirmation from support."
+                    },
+                    {
+                        "task": "Review messaging once the rollout draft is ready",
+                        "owner_mentioned": "Isabella",
+                        "original_deadline": null,
+                        "timestamp": "05:00",
+                        "evidence": "[05:00] Isabella: I’ll review messaging once draft is ready.",
+                        "assignment_status": "confirmed",
+                        "priority": "Medium",
+                        "priority_reason": "Ensures clear communication to customers.",
+                        "urgency": "Medium",
+                        "urgency_reason": "Dependent on the draft being completed.",
+                        "review_required": false,
+                        "review_reason": null
+                    },
+                    {
+                        "task": "Define analytics events for export usage",
+                        "owner_mentioned": "Emma",
+                        "original_deadline": "end of week",
+                        "timestamp": "06:00",
+                        "evidence": "[05:30] Daniel: Analytics events should be defined by end of week. [06:00] Emma: I can define events if backend fields are known.",
+                        "assignment_status": "tentative",
+                        "priority": "Medium",
+                        "priority_reason": "Required to track feature usage.",
+                        "urgency": "High",
+                        "urgency_reason": "Deadline is the end of the week.",
+                        "review_required": true,
+                        "review_reason": "Emma conditioned her acceptance on backend fields being known."
+                    },
+                    {
+                        "task": "Perform an initial security review pass",
+                        "owner_mentioned": "Henry",
+                        "original_deadline": "next week",
+                        "timestamp": "08:20",
+                        "evidence": "[08:20] Henry: I’ll do an initial pass next week.",
+                        "assignment_status": "confirmed",
+                        "priority": "High",
+                        "priority_reason": "Security reviews are critical before full feature enablement.",
+                        "urgency": "Medium",
+                        "urgency_reason": "Scheduled for next week.",
+                        "review_required": false,
+                        "review_reason": null
+                    }
+                ],
+                "decisions": [
+                    "Ship CSV export behind a feature flag."
+                ],
+                "risks": [
+                    "Security review needed before enabling the flag for all users.",
+                    "Potential lack of export/rate limits."
+                ],
+                "dependencies": [
+                    "Frontend is dependent on the backend API/endpoint.",
+                    "Analytics events definition is dependent on known backend fields."
+                ],
+                "open_questions": [
+                    "Do we need export limits / rate limiting?"
+                ]
+            },
+            "action_items": [
+                {
+                    "task": "Create a rollout one-pager for support and sales",
+                    "owner_mentioned": "Emily",
+                    "original_deadline": "next Friday",
+                    "timestamp": "04:10",
+                    "evidence": "[04:10] James: Can someone own that by next Friday? [04:30] Emily: I can, but need confirmation from support.",
+                    "assignment_status": "tentative",
+                    "priority": "Medium",
+                    "priority_reason": "Important for aligning support and sales on the new feature rollout.",
+                    "urgency": "Medium",
+                    "urgency_reason": "Due by next Friday, coinciding with ongoing development.",
+                    "review_required": true,
+                    "review_reason": "Employee could not be uniquely matched. Emily noted she needs confirmation from support.",
+                    "meeting_name": "Product Sync",
+                    "employee": {
+                        "full_name": null,
+                        "email": null,
+                        "role": null,
+                        "matched": false
+                    },
+                    "resolved_deadline": "2026-12-11",
+                    "deadline_status": "resolved"
+                },
+                {
+                    "task": "Review messaging once the rollout draft is ready",
+                    "owner_mentioned": "Isabella",
+                    "original_deadline": null,
+                    "timestamp": "05:00",
+                    "evidence": "[05:00] Isabella: I’ll review messaging once draft is ready.",
+                    "assignment_status": "confirmed",
+                    "priority": "Medium",
+                    "priority_reason": "Ensures clear communication to customers.",
+                    "urgency": "Medium",
+                    "urgency_reason": "Dependent on the draft being completed.",
+                    "review_required": true,
+                    "review_reason": "Employee could not be uniquely matched.",
+                    "meeting_name": "Product Sync",
+                    "employee": {
+                        "full_name": null,
+                        "email": null,
+                        "role": null,
+                        "matched": false
+                    },
+                    "resolved_deadline": null,
+                    "deadline_status": "unspecified"
+                },
+                {
+                    "task": "Define analytics events for export usage",
+                    "owner_mentioned": "Emma",
+                    "original_deadline": "end of week",
+                    "timestamp": "06:00",
+                    "evidence": "[05:30] Daniel: Analytics events should be defined by end of week. [06:00] Emma: I can define events if backend fields are known.",
+                    "assignment_status": "tentative",
+                    "priority": "Medium",
+                    "priority_reason": "Required to track feature usage.",
+                    "urgency": "High",
+                    "urgency_reason": "Deadline is the end of the week.",
+                    "review_required": true,
+                    "review_reason": "Employee could not be uniquely matched. Deadline requires manual verification. Emma conditioned her acceptance on backend fields being known.",
+                    "meeting_name": "Product Sync",
+                    "employee": {
+                        "full_name": null,
+                        "email": null,
+                        "role": null,
+                        "matched": false
+                    },
+                    "resolved_deadline": null,
+                    "deadline_status": "requires_review"
+                },
+                {
+                    "task": "Perform an initial security review pass",
+                    "owner_mentioned": "Henry",
+                    "original_deadline": "next week",
+                    "timestamp": "08:20",
+                    "evidence": "[08:20] Henry: I’ll do an initial pass next week.",
+                    "assignment_status": "confirmed",
+                    "priority": "High",
+                    "priority_reason": "Security reviews are critical before full feature enablement.",
+                    "urgency": "Medium",
+                    "urgency_reason": "Scheduled for next week.",
+                    "review_required": true,
+                    "review_reason": "Employee could not be uniquely matched. Deadline requires manual verification.",
+                    "meeting_name": "Product Sync",
+                    "employee": {
+                        "full_name": null,
+                        "email": null,
+                        "role": null,
+                        "matched": false
+                    },
+                    "resolved_deadline": null,
+                    "deadline_status": "requires_review"
+                }
+            ]
+        },
+        {
+            "meeting": {
+                "meeting_name": "Post-incident review for yesterday’s payment failures",
+                "participants": [
+                    "James",
+                    "Sophia",
+                    "Daniel",
+                    "Michael",
+                    "Henry",
+                    "Emma"
+                ],
+                "main_topics": [
+                    "Payment failures root cause analysis",
+                    "Retry storm and database connection pool exhaustion",
+                    "Logging service crash and missing alerts",
+                    "Retry policy and backoff configuration updates",
+                    "Circuit breaker status",
+                    "Load testing and payment vendor credits"
+                ],
+                "summary": "The team conducted a post-incident review for yesterday's payment failures, determining that a retry storm after a partial timeout exhausted the database connection pool. Additionally, the logging service crashed under load without triggering alerts. The team agreed on action items to update retry policies and add missing log alerts, decided to keep the circuit breaker permanently enabled, and noted risks regarding a lack of load-testing for payment workers.",
+                "important_points": [
+                    "Primary issue was a retry storm after a partial timeout, which amplified DB pressure and exhausted the DB connection pool.",
+                    "The logging service crashed under load, and there were no alerts set up for missing logs.",
+                    "Security noted that retry logic should be reviewed for abuse risk, which was deferred to the next sprint.",
+                    "Post-incident metrics reporting was discussed and agreed to be added to the backlog."
+                ],
+                "action_items": [
+                    {
+                        "task": "Update retry and backoff config",
+                        "owner_mentioned": "Sophia",
+                        "original_deadline": "tomorrow EOD",
+                        "timestamp": "04:10",
+                        "evidence": "Sophia: I’ll update retry and backoff config by tomorrow EOD.",
+                        "assignment_status": "confirmed",
+                        "priority": "High",
+                        "priority_reason": "Fixing retry configuration is critical to preventing recurrence of payment failures and database exhaustion.",
+                        "urgency": "High",
+                        "urgency_reason": "Deadline is set for tomorrow EOD.",
+                        "review_required": false,
+                        "review_reason": null
+                    },
+                    {
+                        "task": "Add alerts for missing logs",
+                        "owner_mentioned": "Daniel",
+                        "original_deadline": "Monday",
+                        "timestamp": "04:40",
+                        "evidence": "Daniel: I’ll add alerts for missing logs by Monday.",
+                        "assignment_status": "confirmed",
+                        "priority": "Medium",
+                        "priority_reason": "Monitoring and alerting are essential for visibility during incidents.",
+                        "urgency": "Medium",
+                        "urgency_reason": "Deadline is set for Monday.",
+                        "review_required": false,
+                        "review_reason": null
+                    },
+                    {
+                        "task": "Contact the payment vendor about outage credits",
+                        "owner_mentioned": "James",
+                        "original_deadline": null,
+                        "timestamp": "06:00",
+                        "evidence": "James: Okay, I’ll take it, but remind me if I forget.",
+                        "assignment_status": "confirmed",
+                        "priority": "Low",
+                        "priority_reason": "Vendor credits are financial/administrative and do not directly impact system stability.",
+                        "urgency": "Low",
+                        "urgency_reason": "No strict deadline was specified.",
+                        "review_required": false,
+                        "review_reason": null
+                    }
+                ],
+                "decisions": [
+                    "Keep circuit breaker enabled permanently."
+                ],
+                "risks": [
+                    "We still don’t load-test payment workers."
+                ],
+                "dependencies": [],
+                "open_questions": [
+                    "Do we need post-incident metrics for reporting?"
+                ]
+            },
+            "action_items": [
+                {
+                    "task": "Update retry and backoff config",
+                    "owner_mentioned": "Sophia",
+                    "original_deadline": "tomorrow EOD",
+                    "timestamp": "04:10",
+                    "evidence": "Sophia: I’ll update retry and backoff config by tomorrow EOD.",
+                    "assignment_status": "confirmed",
+                    "priority": "High",
+                    "priority_reason": "Fixing retry configuration is critical to preventing recurrence of payment failures and database exhaustion.",
+                    "urgency": "High",
+                    "urgency_reason": "Deadline is set for tomorrow EOD.",
+                    "review_required": true,
+                    "review_reason": "Employee could not be uniquely matched.",
+                    "meeting_name": "Post-incident review for yesterday’s payment failures",
+                    "employee": {
+                        "full_name": null,
+                        "email": null,
+                        "role": null,
+                        "matched": false
+                    },
+                    "resolved_deadline": "2026-12-07",
+                    "deadline_status": "resolved"
+                },
+                {
+                    "task": "Add alerts for missing logs",
+                    "owner_mentioned": "Daniel",
+                    "original_deadline": "Monday",
+                    "timestamp": "04:40",
+                    "evidence": "Daniel: I’ll add alerts for missing logs by Monday.",
+                    "assignment_status": "confirmed",
+                    "priority": "Medium",
+                    "priority_reason": "Monitoring and alerting are essential for visibility during incidents.",
+                    "urgency": "Medium",
+                    "urgency_reason": "Deadline is set for Monday.",
+                    "review_required": true,
+                    "review_reason": "Employee could not be uniquely matched.",
+                    "meeting_name": "Post-incident review for yesterday’s payment failures",
+                    "employee": {
+                        "full_name": null,
+                        "email": null,
+                        "role": null,
+                        "matched": false
+                    },
+                    "resolved_deadline": "2026-12-07",
+                    "deadline_status": "resolved"
+                },
+                {
+                    "task": "Contact the payment vendor about outage credits",
+                    "owner_mentioned": "James",
+                    "original_deadline": null,
+                    "timestamp": "06:00",
+                    "evidence": "James: Okay, I’ll take it, but remind me if I forget.",
+                    "assignment_status": "confirmed",
+                    "priority": "Low",
+                    "priority_reason": "Vendor credits are financial/administrative and do not directly impact system stability.",
+                    "urgency": "Low",
+                    "urgency_reason": "No strict deadline was specified.",
+                    "review_required": true,
+                    "review_reason": "Employee could not be uniquely matched.",
+                    "meeting_name": "Post-incident review for yesterday’s payment failures",
+                    "employee": {
+                        "full_name": null,
+                        "email": null,
+                        "role": null,
+                        "matched": false
+                    },
+                    "resolved_deadline": null,
+                    "deadline_status": "unspecified"
+                }
+            ]
+        }
+    ],
+    "generated_at": "2026-12-06T19:03:23"
+}
